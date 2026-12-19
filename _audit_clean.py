@@ -70,9 +70,13 @@ def fetch_corpus():
     print(f"语料 {total} § 去重 {len(slims)}｜有 PMCID {sum(1 for s in slims if s['pmcid'])}", flush=True)
     return slims
 
-BLOCK = re.compile(r"bafilomycin|baf[\s\-]?a1|concanamycin|ammonium chloride|chloroquine|\bCQ\b", re.I)
-LCDEG = re.compile(r"LC3[\s\-]?II|LC3B[\s\-]?II|flux|accumulat|turnover|degradation", re.I)
-TANDEM = re.compile(r"RFP[\s\-]?GFP[\s\-]?LC3|GFP[\s\-]?RFP[\s\-]?LC3|tfLC3|tandem[\s\-]?(fluorescent|fluorescence)[\s\-]?LC3|mCherry[\s\-]?GFP[\s\-]?LC3|mRFP[\s\-]?GFP[\s\-]?LC3|Keima", re.I)
+D0 = r"[\s\-\u2010\u2011\u2012\u2013\u2014\u2015\u2212\uFE63\uFF0D]?"
+BLOCK = re.compile(r"bafilomycin|baf" + D0 + r"a1|concanamycin|ammonium chloride|chloroquine|\bCQ\b", re.I)
+LCDEG = re.compile(r"LC3" + D0 + r"II|LC3B" + D0 + r"II|flux|accumulat|turnover|degradation", re.I)
+TANDEM = re.compile(r"RFP" + D0 + r"GFP" + D0 + r"LC3(?:B|A)?|GFP" + D0 + r"RFP" + D0 + r"LC3(?:B|A)?|"
+                    r"mCherry" + D0 + r"GFP" + D0 + r"LC3(?:B|A)?|mRFP" + D0 + r"GFP" + D0 + r"LC3(?:B|A)?|"
+                    r"mCherry" + D0 + r"LC3(?:B|A)?" + D0 + r"GFP|GFP" + D0 + r"LC3(?:B|A)?" + D0 + r"mCherry|"
+                    r"tfLC3|tandem" + D0 + r"(?:fluorescent|fluorescence)" + D0 + r"LC3|Keima", re.I)
 WB = re.compile(r"western\s*blot|immunoblot", re.I)
 IH = re.compile(r"immunohistochem|immunocyto|immunofluoresc|fluorescence\s+microscop|confocal", re.I)
 TEM = re.compile(r"transmission\s+electron\s+microscop|\bTEM\b", re.I)
@@ -107,6 +111,7 @@ def work(rec):
         "pmcid": rec["pmcid"], "pmid": rec["pmid"], "year": rec["year"],
         "journal": rec["journal"], "title": rec["title"], "ok": True,
         "review_file": bool(re.search(r"Reviewer\s*#|peer\s+review\s+file|Reviewer report", txt, re.I)),
+        "corrigendum": bool(re.match(r"\s*corrigendum", rec.get("title") or "", re.I)),
         "wetlab": bool((WB.search(txt) or IH.search(txt) or TEM.search(txt)) and READOUT.search(txt)),
         "flux": bool(flux_snip) or bool(TANDEM.search(txt)),
         "tandem": bool(TANDEM.search(txt)),

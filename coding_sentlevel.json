@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-10-26T13:52:09",
+ "generated_at": "2026-12-19",
  "records": [
   {
    "pmcid": "PMC13139068",
@@ -10,10 +10,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC13083393",
@@ -24,10 +27,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC12215040",
@@ -38,14 +44,18 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": true,
+   "wetlab_doclevel": true,
    "flux": true,
    "tandem": false,
    "mm_snip": [
     "(C) Western blotting data showing the protein levels of LC3B-I (upper bands) and LC3B-II (lower bands) in TMZ-sensitive and TMZ-resistant cells are shown. $$$ p 0.001 vs."
    ],
    "flux_snip": [
-    "Next, we also assessed autophagic activity of these cell lines by measuring change of the LC3B-II/LC3B-I ratio upon treatment of late-stage autophagy inhibitor CQ."
-   ]
+    "Next, we also assessed autophagic activity of these cell lines by measuring change of the LC3B-II/LC3B-I ratio upon treatment of late-stage autophagy inhibitor CQ.",
+    "As shown in Fig. 7C , an increase in the LC3B-II/LC3B-I ratio was observed in all three TMZ-sensitive and -resistant cell lines following CQ treatment."
+   ],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC12897147",
@@ -56,10 +66,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC13140268",
@@ -70,12 +83,15 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": true,
-   "flux": false,
-   "tandem": false,
+   "wetlab_doclevel": true,
+   "flux": true,
+   "tandem": true,
    "mm_snip": [
     "Transfected SW480 cells were seeded into confocal dishes and transduced with adv‐mCherry‐LC3B‐GFP at a multiplicity of infection (MOI) of 50."
    ],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "y nuclear counterstaining with Hoechst 33342. Autophagic flux was analyzed using a tandem mCherry–GFP–LC3B adenoviral reporter. Transfected SW480 cells were seeded into confocal dishes and transdu",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC12976212",
@@ -86,10 +102,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC13254102",
@@ -100,10 +119,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC12920215",
@@ -114,12 +136,15 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": true,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [
     "In addition, the immunohistochemical analysis also confirmed upregulated ATG13 expression in STAD tissues compared to the matching adjacent noncancerous tissues ( Figure 1D )."
    ],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC11379032",
@@ -130,10 +155,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC12657988",
@@ -144,10 +172,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC13126270",
@@ -158,10 +189,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC12141863",
@@ -172,10 +206,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC12913385",
@@ -186,10 +223,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC12483933",
@@ -200,10 +240,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC11999454",
@@ -214,10 +257,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC11499073",
@@ -228,10 +274,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC11890388",
@@ -242,10 +291,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC10847443",
@@ -256,10 +308,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC11700244",
@@ -270,10 +325,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC12051938",
@@ -284,10 +342,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC12214228",
@@ -298,10 +359,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC11680532",
@@ -312,12 +376,15 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": true,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [
     "A total of 145 HCC tissues as well as paired adjacent normal tissues were collected, then immunohistochemistry was conducted to access the expression of ATG12."
    ],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8529386",
@@ -328,10 +395,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9293571",
@@ -342,10 +412,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC11122227",
@@ -356,10 +429,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8857975",
@@ -370,10 +446,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC13325441",
@@ -384,10 +463,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8994655",
@@ -398,10 +480,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9741795",
@@ -412,10 +497,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8987880",
@@ -426,10 +514,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9289723",
@@ -440,10 +531,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": true
   },
   {
    "pmcid": "PMC10924944",
@@ -454,10 +548,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8884161",
@@ -468,10 +565,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9424910",
@@ -482,10 +582,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9900120",
@@ -496,10 +599,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9097333",
@@ -510,10 +616,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC10148536",
@@ -524,12 +633,15 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": true,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [
     "B Western blotting was performed to evaluate the FOXO1 expression, p62 degradation and, LC3-II accumulation in SKOV3 cells when FOXO1 is knockdown, in response to serum starvation (SS) for 12 h."
    ],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8130280",
@@ -540,10 +652,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": true,
    "tandem": true,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "amber and the migration assay was performed. Autophagy flux HEK293 Cells infected with Ad-mCherry-GFP-LC3 (Hanbio Biotech) were seeded into 12-well plates and infected with shVPS35 or Con lentivi",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8840057",
@@ -554,10 +669,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9342864",
@@ -568,10 +686,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9953331",
@@ -582,12 +703,15 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": true,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [
     "To verify the autophagy levels in the tumor tissues, immunohistochemical assays were performed for autophagy markers (LC3B, p62 and Beclin1)."
    ],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8567030",
@@ -598,10 +722,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8380919",
@@ -612,10 +739,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC10475358",
@@ -626,10 +756,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8322075",
@@ -640,10 +773,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9271611",
@@ -654,10 +790,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9945660",
@@ -668,10 +807,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8080392",
@@ -682,10 +824,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC10493283",
@@ -696,10 +841,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC10294479",
@@ -710,10 +858,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8252967",
@@ -724,10 +875,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8758260",
@@ -738,10 +892,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC10022822",
@@ -752,10 +909,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8674813",
@@ -766,10 +926,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8797385",
@@ -780,10 +943,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9669765",
@@ -794,10 +960,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9345713",
@@ -808,10 +977,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9890868",
@@ -822,10 +994,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9805482",
@@ -836,10 +1011,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8854264",
@@ -850,10 +1028,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8841483",
@@ -864,10 +1045,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC7937322",
@@ -878,10 +1062,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8987527",
@@ -892,6 +1079,7 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": true,
+   "wetlab_doclevel": true,
    "flux": true,
    "tandem": false,
    "mm_snip": [
@@ -899,7 +1087,9 @@
    ],
    "flux_snip": [
     "As shown in Figure 10B , chloroquine reversed the increases in the LC3B-II/LC3B-I ratio and Beclin-1, ATG5, and ATG7 levels induced by sh-FKBP1A."
-   ]
+   ],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9519154",
@@ -910,10 +1100,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8692741",
@@ -924,10 +1117,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8051719",
@@ -938,10 +1134,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9952986",
@@ -952,10 +1151,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8048278",
@@ -966,10 +1168,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9421005",
@@ -980,10 +1185,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC10097963",
@@ -994,10 +1202,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8419440",
@@ -1008,10 +1219,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9753905",
@@ -1022,10 +1236,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8806698",
@@ -1036,10 +1253,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8592714",
@@ -1050,10 +1270,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8364711",
@@ -1064,10 +1287,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9585256",
@@ -1078,6 +1304,7 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": true,
+   "wetlab_doclevel": true,
    "flux": true,
    "tandem": false,
    "mm_snip": [
@@ -1085,7 +1312,9 @@
    ],
    "flux_snip": [
     "The results revealed that the conversion of LC3, from LC3-I to LC3-II, was significantly increased after applying the combination of DDP and CQ."
-   ]
+   ],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9648085",
@@ -1096,12 +1325,15 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": true,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [
     "The expression of p62, LC3, and Beclin1 was analyzed in central and invasive tumor segments with immunohistochemistry combined with tissue microarray."
    ],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8517509",
@@ -1112,10 +1344,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8806227",
@@ -1126,10 +1361,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8848359",
@@ -1140,10 +1378,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC10257287",
@@ -1154,10 +1395,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC7982771",
@@ -1168,10 +1412,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9034603",
@@ -1182,10 +1429,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC7950257",
@@ -1196,10 +1446,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC10069683",
@@ -1210,10 +1463,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9335970",
@@ -1224,10 +1480,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8080081",
@@ -1238,10 +1497,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8321089",
@@ -1252,10 +1514,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8712323",
@@ -1266,10 +1531,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8776460",
@@ -1280,10 +1548,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC10120910",
@@ -1294,12 +1565,15 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": true,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [
     "Abbreviations HCC hepatocellular carcinoma RFS recurrence-free survival OS overall survival ARGs autophagy-related genes HADb Human Autophagy Database ATG7 autophagy-related 7 ROS reactive oxygen species TCGA The Cancer Genome Atlas DCA decision curve analysis GO Gene Ontology KEGG Kyoto Encyclopedia of Genes and Genomes GSEA Gene set enrichment analyses IHC Immunohistochemistry LIHC The liver hepatocellular carcinoma ROC Receiver operating characteristic AFP Alpha-fetoprotein C-index concordance index FDR false discovery rate AUC Area under the curve TNM tumor-node-metastasis HR Hazard ratio CI Confidence interval AUTHOR CONTRIBUTIONS: LzL and HXW designed the study."
    ],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC7985555",
@@ -1310,10 +1584,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9054801",
@@ -1324,10 +1601,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8541751",
@@ -1338,10 +1618,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8146553",
@@ -1352,10 +1635,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC7900625",
@@ -1366,10 +1652,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC7831610",
@@ -1380,10 +1669,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8828781",
@@ -1394,10 +1686,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9550247",
@@ -1408,10 +1703,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9550254",
@@ -1422,10 +1720,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8278057",
@@ -1436,10 +1737,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8573096",
@@ -1450,10 +1754,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8810042",
@@ -1464,10 +1771,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8173133",
@@ -1478,10 +1788,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8888901",
@@ -1492,10 +1805,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC7892971",
@@ -1506,10 +1822,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8568514",
@@ -1520,10 +1839,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8520473",
@@ -1534,10 +1856,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9641375",
@@ -1548,10 +1873,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": true
   },
   {
    "pmcid": "PMC8121606",
@@ -1562,10 +1890,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9798206",
@@ -1576,10 +1907,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC7852040",
@@ -1590,10 +1924,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9466988",
@@ -1604,12 +1941,15 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": true,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [
     "(A) Immunofluorescence analysis of key autophagy marker LC3B in A549 cells with or without knockdown of NFYC-AS1 expression."
    ],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8695429",
@@ -1620,10 +1960,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8794669",
@@ -1634,10 +1977,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8657766",
@@ -1648,10 +1994,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9662042",
@@ -1662,10 +2011,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9280409",
@@ -1676,10 +2028,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8373491",
@@ -1690,10 +2045,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8421821",
@@ -1704,10 +2062,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8721006",
@@ -1718,10 +2079,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8181090",
@@ -1732,10 +2096,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9830320",
@@ -1746,10 +2113,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC7738973",
@@ -1760,10 +2130,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8379639",
@@ -1774,10 +2147,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8238568",
@@ -1788,10 +2164,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8667135",
@@ -1802,10 +2181,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9985460",
@@ -1816,10 +2198,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8817038",
@@ -1830,10 +2215,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC7947511",
@@ -1844,10 +2232,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8184684",
@@ -1858,10 +2249,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9169202",
@@ -1872,10 +2266,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9124146",
@@ -1886,10 +2283,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8239411",
@@ -1900,10 +2300,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9317787",
@@ -1914,6 +2317,7 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": true,
+   "wetlab_doclevel": true,
    "flux": true,
    "tandem": false,
    "mm_snip": [
@@ -1921,7 +2325,9 @@
    ],
    "flux_snip": [
     "The inhibition of the autophagy machinery significantly impaired the autophagy level as expected, decreasing the autophagosome number when the initiation of autophagy was inhibited (cells treated with 3-Methyladenin or SAR405) and increasing the accumulation of the autophagy vacuoles when the maturation step was blocked (cells treated with bafilomycin) ( Figure 7 B)."
-   ]
+   ],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8714132",
@@ -1932,10 +2338,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8248343",
@@ -1946,10 +2355,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9101482",
@@ -1960,10 +2372,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC9048552",
@@ -1974,10 +2389,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8387651",
@@ -1988,10 +2406,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8548643",
@@ -2002,10 +2423,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8521014",
@@ -2016,10 +2440,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC7812060",
@@ -2030,10 +2457,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8047156",
@@ -2044,10 +2474,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8007922",
@@ -2058,10 +2491,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC7866901",
@@ -2072,10 +2508,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8558832",
@@ -2086,10 +2525,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8200670",
@@ -2100,10 +2542,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8351728",
@@ -2114,10 +2559,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC7871905",
@@ -2128,10 +2576,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8049181",
@@ -2142,10 +2593,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8975700",
@@ -2156,12 +2610,15 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": true,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [
     "Autophagy-Related Protein Expression Detection Western blot (WB) was employed to identify the expression of autophagy-associated proteins LC3II, Beclin-1, RAB7, LAMP2, and p62 in mononuclear cells."
    ],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC7870991",
@@ -2172,10 +2629,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8176230",
@@ -2186,10 +2646,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8531750",
@@ -2200,12 +2663,15 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": true,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [
     "The primers used in this study were as follows: NKILA , sense strand 5′-CGGATACATCTTAGTTGTTATG-3′, antisense strand 5′-GTGCTGGAATCATCATTG-3′ and LINC00174 , sense strand 5′-GCATTAGATTCTCATAGG-3′, antisense strand 5′-GGCATTAGATTCTCATAG-3′. 2.8.3 Western Blot LC3B , p62 , beclin1 , and ATG7 were extracted from the indicated cells using radioimmunoprecipitation assay (RIPA) lysis buffer, and a BCA Protein Assay Kit (Thermo Scientific, USA) was used to measure the protein concentration."
    ],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC7802146",
@@ -2216,10 +2682,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8281215",
@@ -2230,10 +2699,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8253645",
@@ -2244,10 +2716,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC7979286",
@@ -2258,10 +2733,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8605829",
@@ -2272,10 +2750,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8785981",
@@ -2286,10 +2767,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC7786978",
@@ -2300,10 +2784,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC7982638",
@@ -2314,10 +2801,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8370088",
@@ -2328,10 +2818,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC7910047",
@@ -2342,10 +2835,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8298711",
@@ -2356,14 +2852,18 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": true,
+   "wetlab_doclevel": true,
    "flux": true,
    "tandem": false,
    "mm_snip": [
     "Results High expression level of MAP1LC3B protein is associated with aggressiveness of human PCa The expression and subcellular localization of MAP1LC3B protein in 80 cases of PCa tissues and 14 cases of non-cancerous prostate tissues were detected using immunohistochemistry (IHC)."
    ],
    "flux_snip": [
-    "However, when adding concentration gradient Bafilomycin A1 (BafA1) to block autophagy flux, hsa_circ_0001747 remained stable in both 22Rv1 and DU145 cells (Fig. 8B )."
-   ]
+    "However, when adding concentration gradient Bafilomycin A1 (BafA1) to block autophagy flux, hsa_circ_0001747 remained stable in both 22Rv1 and DU145 cells (Fig. 8B ).",
+    "Therefore, two specific vacuolar H + -ATPase inhibitors, i.e., chloroquine (CQ) and BafA1, which can inhibit the binding of autophagosomes and lysosomes to prevent LC3-II from degradation, were used for our further experiments [ 25 ]."
+   ],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8488280",
@@ -2374,10 +2874,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": true,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC8338924",
@@ -2388,10 +2891,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   },
   {
    "pmcid": "PMC11623155",
@@ -2402,10 +2908,13 @@
    "ok": true,
    "review_file": false,
    "tier2_sentlevel": false,
+   "wetlab_doclevel": false,
    "flux": false,
    "tandem": false,
    "mm_snip": [],
-   "flux_snip": []
+   "flux_snip": [],
+   "tandem_snip": "",
+   "corrigendum": false
   }
  ]
 }

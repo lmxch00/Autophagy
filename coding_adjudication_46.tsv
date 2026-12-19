@@ -1,0 +1,47 @@
+pmcid	pmid	year	journal	tier_after_adjudication	reason
+PMC13139068	42093974	2026	Front Immunol	1	IHC stained GOLGA2 only (not a marker); LC3B appears only in citations
+PMC13083393	41793596	2026	Discov Oncol	2	HPA immunohistochemistry includes MAP1LC3B
+PMC12976212	41821654	2026	3 Biotech	1	HPA IHC of MTDH/HSP90AA1/VDAC1 only; ATG7 only in citations
+PMC12657988	41298756	2025	Sci Rep	2	HPA IHC covers the risk-set ATG genes (ATG4B, ATG16L2, etc.; GABARAP absent)
+PMC12913385	41716403	2026	Front Immunol	2	Tissue microarray immunofluorescence of Beclin-1 (BECN1)
+PMC12483933	41040512	2025	Front Oncol	1	No own experiment; marker only in citations
+PMC11700244	39760097	2025	Biochem Biophys Rep	2	Own IHC and western blot of SQSTM1 and GABARAPL1 (10 HCC samples)
+PMC9293571	35860692	2022	Dis Markers	1	No marker measurement (citations only)
+PMC8857975	35210825	2022	Int J Gen Med	1	Western blot/IHC of NAMPT and CTSB only (not markers)
+PMC8987880	35402580	2022	Ann Transl Med	2	Own IHC of five hub genes including AMBRA1
+PMC9424910	36052243	2022	Front Oncol	1	BafA1/CQ used only in a CCK-8 viability assay; markers only in citations
+PMC9900120	36756126	2023	Front Immunol	1	IHC stained IFNG only
+PMC8840057	35186475	2022	PeerJ	1	False positive: 'tem' matched a DOI string (j.tem.2018); no experiments
+PMC8380919	34374416	2021	Biosci Rep	1	Marker only in citations
+PMC10475358	37670976	2023	J Cancer	1	IHC of TNFSF10 and PDCD1 only
+PMC8322075	34335109	2021	Pathol Oncol Res	1	Citations only
+PMC8758260	35036428	2022	Biomed Res Int	1	Citations only
+PMC8797385	35116589	2021	Transl Cancer Res	1	Citations only
+PMC9805482	36586072	2022	Discov Oncol	2	Own western blot of LC3, Beclin-1 and p62
+PMC8854264	35186763	2022	Front Oncol	1	Western blot of EIF4EBP1 only; markers only in citations
+PMC7937322	33676525	2021	J Ovarian Res	1	Citations only
+PMC8048278	33858375	2021	BMC Cancer	1	IHC of P4HB/NRG1/BIRC5 only
+PMC10097963	37065476	2023	Front Genet	1	Western blot present but no marker measured; CQ only in citations
+PMC9753905	36530992	2022	Front Oncol	2	Western blot of LC3B and Beclin-1 after rapamycin
+PMC9034603	35459137	2022	World J Surg Oncol	1	Citations only
+PMC8321089	34336650	2021	Front Oncol	1	No own experiment (states IHC was not done)
+PMC8776460	35069935	2022	Dis Markers	1	No methodological experiment
+PMC9054801	35488119	2022	Sci Rep	1	IHC of BAK1/ITGA3/BAG3/APOL1 only
+PMC9550247	36178365	2022	Aging (Albany NY)	1	HPA IHC of EIF2AK3/ITGB1 only
+PMC8810042	34696669	2021	Bioengineered	2	HPA immunohistochemistry includes GABARAP (ATG8 family)
+PMC8568514	34746309	2021	Biomed Res Int	1	Citations only
+PMC8520473	34675625	2021	Int J Gen Med	2	HPA protein expression includes SQSTM1
+PMC8695429	34956177	2021	Front Immunol	1	No experiment
+PMC8794669	35097120	2022	Biomed Res Int	1	Citations only
+PMC9280409	35846146	2022	Front Genet	1	Citations only
+PMC8373491	34423028	2021	Biomed Res Int	1	IHC of FADD only
+PMC7738973	33390777	2021	Int J Med Sci	1	Citations only
+PMC8817038	35121801	2022	Sci Rep	2	Own IHC includes ATG7 and others (42 ESCC samples)
+PMC7947511	33717544	2021	J Thorac Dis	1	HPA assessed BIRC5 only; no marker
+PMC8184684	33960661	2021	J Cell Mol Med	2	HPA IHC of the model's autophagy-related proteins
+PMC7866901	33604190	2021	PeerJ	1	No own IHC/WB (database expression only)
+PMC8558832	34737609	2021	Int J Gen Med	1	GEPIA mRNA only
+PMC8351728	34315829	2021	Aging (Albany NY)	2	HPA IHC of six risk genes including MAP1LC3C
+PMC7871905	33575215	2020	Front Oncol	2	HPA protein of ATG12, BECN1 and MAP1LC3B
+PMC8281215	34306201	2021	Exp Ther Med	2	Own IHC includes ATG4B (15 COAD samples)
+PMC8488280	34616731	2021	Front Cell Dev Biol	1	IHC stained CD4+ T cells only

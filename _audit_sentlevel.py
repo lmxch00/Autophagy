@@ -8,12 +8,16 @@ import json, os, re, time, urllib.request, concurrent.futures as cf
 OUT = os.path.dirname(os.path.abspath(__file__))
 FT = "https://www.ebi.ac.uk/europepmc/webservices/rest/{pmcid}/fullTextXML"
 
+D0 = r"[\s\-\u2010\u2011\u2012\u2013\u2014\u2015\u2212\uFE63\uFF0D]?"
 METHOD = re.compile(r"western\s*blot|immunoblot|immunohistochem|immunocyto|immunofluoresc|"
                     r"fluorescence\s+microscop|confocal|electron\s+microscop", re.I)
-MARKER = re.compile(r"\bLC3(?:B|A)?(?:[\s\-]?I{1,2})?\b|MAP1LC3B|SQSTM1|\bp62\b|\bATG\d+\b|autophagosom", re.I)
-BLOCK = re.compile(r"bafilomycin|baf[\s\-]?a1|concanamycin|ammonium chloride|chloroquine|\bCQ\b", re.I)
-LCDEG = re.compile(r"LC3[\s\-]?II|LC3B[\s\-]?II|flux|accumulat|turnover|degradation", re.I)
-TANDEM = re.compile(r"RFP[\s\-]?GFP[\s\-]?LC3|GFP[\s\-]?RFP[\s\-]?LC3|tfLC3|tandem[\s\-]?(fluorescent|fluorescence)[\s\-]?LC3|mCherry[\s\-]?GFP[\s\-]?LC3|mRFP[\s\-]?GFP[\s\-]?LC3|Keima", re.I)
+MARKER = re.compile(r"\bLC3(?:B|A)?(?:" + D0 + r"?I{1,2})?\b|MAP1LC3B|SQSTM1|\bp62\b|\bATG\d+\b|autophagosom", re.I)
+BLOCK = re.compile(r"bafilomycin|baf" + D0 + r"a1|concanamycin|ammonium chloride|chloroquine|\bCQ\b", re.I)
+LCDEG = re.compile(r"LC3" + D0 + r"II|LC3B" + D0 + r"II|flux|accumulat|turnover|degradation", re.I)
+TANDEM = re.compile(r"RFP" + D0 + r"GFP" + D0 + r"LC3(?:B|A)?|GFP" + D0 + r"RFP" + D0 + r"LC3(?:B|A)?|"
+                    r"mCherry" + D0 + r"GFP" + D0 + r"LC3(?:B|A)?|mRFP" + D0 + r"GFP" + D0 + r"LC3(?:B|A)?|"
+                    r"mCherry" + D0 + r"LC3(?:B|A)?" + D0 + r"GFP|GFP" + D0 + r"LC3(?:B|A)?" + D0 + r"mCherry|"
+                    r"tfLC3|tandem" + D0 + r"(?:fluorescent|fluorescence)" + D0 + r"LC3|Keima", re.I)
 
 def getft(p, tries=3):
     for i in range(tries):
@@ -36,6 +40,8 @@ def work(rec):
     return {"pmcid": rec["pmcid"], "pmid": rec["pmid"], "year": rec["year"],
             "journal": rec["journal"], "title": rec["title"], "ok": True,
             "review_file": bool(re.search(r"Reviewer\s*#|peer\s+review\s+file|Reviewer report", t, re.I)),
+            "wetlab_doclevel": rec.get("wetlab"),
+            "corrigendum": rec.get("corrigendum", False),
             "tier2_sentlevel": bool(method_marker_sent),
             "flux": bool(flux_sent) or bool(TANDEM.search(t)),
             "tandem": bool(TANDEM.search(t)),

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: >-
+  Data and code archive for "Autophagy-related prognostic signatures report
+  gene expression, not autophagic flux: 167 coded reports from a census of 212"
+message: >-
+  Please cite the version-specific DOI that corresponds to the release of this
+  archive that accompanied the version of the Letter you are referring to.
+type: dataset
+authors:
+  - family-names: Zhang
+    given-names: Bing
+    orcid: "https://orcid.org/0000-0003-1062-4207"
+    affiliation: Department of Oncology, Tangshan People's Hospital, Tangshan, Hebei, China
+version: 2.0.0
+date-released: "2026-12-19"
+license: CC-BY-4.0
+doi: "10.17605/OSF.IO/9SRG3"
+repository-code: "https://github.com/lmxch00/Autophagy"
+keywords:
+  - autophagy
+  - autophagic flux
+  - meta-research
+  - prognostic signature
+  - reporting standards
+  - bibliometrics
